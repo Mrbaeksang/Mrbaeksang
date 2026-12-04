@@ -9,23 +9,19 @@
 
 ## 01 / Skills
 
-[![Skills 쇼릴: Claude Code와 Codex의 작업 흐름, 합성 UI 검증 사례](assets/profile/skills-reel.gif)](https://github.com/Mrbaeksang/skills)
-
-Claude Code와 Codex가 **요구사항을 확정하고, 기존 코드를 찾고, 실제 동작을 확인하도록** 만든 플러그인입니다. 예제에서는 도서 연장 후 반납일과 그룹이 바뀌면서도 전체 대출 수는 유지되는지 확인했습니다.
+**Claude Code·Codex 플러그인.** 요구사항 정리, 기존 구현 재사용, 동작 검증을 각각 호출할 수 있는 스킬로 만들었습니다.
 
 [소스 코드](https://github.com/Mrbaeksang/skills) · [설치](https://github.com/Mrbaeksang/skills#설치) · [합성 UI 검증 기록](https://github.com/Mrbaeksang/skills/pull/80)
 
 ## 02 / 사주박사
 
-[![사주박사 쇼릴: 실제 앱의 월령공주 선택, 운세, 타로 화면](assets/profile/saju-reel.gif)](https://baeksang.dev/work/sajubaksa)
-
 캐릭터와 대화하며 운세와 타로를 보는 앱입니다. 웹·모바일·서버와 크레딧·인앱결제를 개발하고 **Google Play와 토스 앱인토스**에 출시했습니다.
 
 [Google Play](https://play.google.com/store/apps/details?id=com.sajubaksa.android) · [개발·출시 사례](https://baeksang.dev/work/sajubaksa)
 
-## 03 / 제품 개발·기업 프로젝트
+<a href="https://baeksang.dev/work/sajubaksa"><img src="assets/screens/phone-01-master-wolryeong.webp" width="220" alt="사주박사 실제 앱의 월령공주 선택 화면"></a>
 
-![제품 개발과 기업 프로젝트 8개 쇼릴: OKR SaaS, Flow MCP, 로컬 LLM, AskUp, Qnova, Timely, 야무진마케팅, 빌트이엔씨](assets/profile/work-reel.gif)
+## 03 / 제품 개발·기업 프로젝트
 
 | 프로젝트 | 담당 범위 |
 | :--- | :--- |
@@ -39,8 +35,6 @@ Claude Code와 Codex가 **요구사항을 확정하고, 기존 코드를 찾고,
 | **[빌트이엔씨](https://baeksang.dev/work/built)** | 현장별 계약·기록을 정산에 연결하는 업무 시스템을 개발했습니다. |
 
 ## 04 / 개인 프로젝트
-
-![개인 프로젝트 5개 쇼릴: HWPX 한글 도우미, 로컬 문서 마스커, baeksang.dev, Skilledge, DeepCloak](assets/profile/lab-reel.gif)
 
 | 프로젝트 | 하는 일 |
 | :--- | :--- |
