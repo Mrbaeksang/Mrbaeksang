@@ -8,148 +8,78 @@
 
 # 백상현 · Sanghyeon Baek
 
-### 기업의 업무를 시스템으로 만들고, AI 제품을 개발·운영합니다.
+[포트폴리오](https://baeksang.dev/work) · [개발 기록](https://baeksang.dev/notes) · [이메일](mailto:contact@baeksang.dev)
 
-웹·앱·백엔드부터 AI 연동과 배포까지 개발합니다. 기업 의뢰 프로젝트는 단독 수행했으며, 직접 출시한 제품도 운영하고 있습니다.
+## 오픈소스
 
-[포트폴리오](https://baeksang.dev/work) · [공개 코드](https://github.com/Mrbaeksang?tab=repositories) · [개발 기록](https://baeksang.dev/notes) · [이메일](mailto:qortkdgus95@gmail.com)
+### [Skills](https://github.com/Mrbaeksang/skills)
 
-## 기업과 함께 만든 시스템
+AI에게 같은 설명을 반복하거나, 이미 있는 코드를 다시 만들게 하거나, 읽지 않을 보고서를 받는 일이 싫었습니다. 그래서 제가 Claude Code와 Codex에 일을 맡길 때 쓰는 기준을 플러그인으로 만들었습니다.
 
-의뢰받은 범위의 설계·개발을 단독 수행했습니다. 각 프로젝트의 담당 범위와 구현 내용은 상세 페이지에서 확인할 수 있습니다.
+질문은 한 번에 모으고, 새로 짜기 전에 기존 코드가 어디서 쓰이는지부터 봅니다. 테스트가 초록색이어도 사용자가 하려던 일이 실제로 되는지 확인합니다. 남기는 기록도 다음 사람이 이어서 일하는 데 필요한 것만 남깁니다.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://baeksang.dev/work/askup"><img src="assets/portfolio/askup.png" alt="AskUp: 사용자 앱, 백엔드 API, 관리자 기능을 연결하는 업무 흐름"></a>
-<h3>AskUp · Upstage</h3>
-<p>크로스플랫폼 앱·백엔드·관리자 기능 개발. AI 대화 스트리밍, 문서 처리, 인증과 대화 기억을 연결했습니다.</p>
-<p><sub>Kotlin Multiplatform · Spring Boot · PostgreSQL</sub></p>
-<a href="https://baeksang.dev/work/askup">담당 범위 보기 →</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://baeksang.dev/work/asahi"><img src="assets/portfolio/asahi.png" alt="아사히카세이: 제조 공정 데이터, 모니터링, AI 기능의 연결"></a>
-<h3>아사히카세이</h3>
-<p>한국법인의 도공공정 모니터링 갱신과 AI 기능 개발을 수행했습니다. 전체 과업을 완료하고 소스코드를 이관했습니다.</p>
-<p><sub>제조 공정 모니터링 · AI 기능 개발</sub></p>
-<a href="https://baeksang.dev/work/asahi">담당 범위 보기 →</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://baeksang.dev/work/yamujin"><img src="assets/portfolio/yamujin.png" alt="야무진마케팅: 업체와 캠페인, 외주 발주, 권한과 이력 관리"></a>
-<h3>야무진마케팅</h3>
-<p>업체·캠페인·외주 발주를 연결한 맞춤 업무관리 시스템. 발주서 생성과 역할별 권한, 변경 이력을 구현했습니다.</p>
-<p><sub>FastAPI · React · PostgreSQL</sub></p>
-<a href="https://baeksang.dev/work/yamujin">담당 범위 보기 →</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://baeksang.dev/work/qnova"><img src="assets/portfolio/qnova.png" alt="Qnova: 교재 업로드, AI 자료 생성, 검토와 편집, 문서 출력"></a>
-<h3>Qnova</h3>
-<p>교재 업로드부터 AI 학습자료 생성, 검토·편집, PDF·DOCX 출력까지 웹과 백엔드 전체를 개발했습니다.</p>
-<p><sub>Next.js · FastAPI · LangGraph</sub></p>
-<a href="https://baeksang.dev/work/qnova">담당 범위 보기 →</a>
-</td>
-</tr>
-</table>
+| 프로젝트 | 하는 일 |
+| :--- | :--- |
+| **[Korea Stock Analyzer MCP](https://github.com/Mrbaeksang/korea-stock-analyzer-mcp)** | 실제 DART 공시와 KRX 시세로 한국 상장사를 분석하는 원격 MCP 서버입니다. |
+| **[My Site Template](https://github.com/Mrbaeksang/my-site-template)** | 코딩 없이 편집 모드에서 글과 사진을 바꿀 수 있는 Next.js 포트폴리오 템플릿입니다. |
 
-<sub>이미지는 업무 흐름을 설명하는 AI 인포그래픽입니다. 화면과 데이터는 예시이며 실제 서비스 화면이 아닙니다.</sub>
+## 개인 프로젝트
 
-**Timely AI MCP Hub** — 웹·백엔드 설계·개발 및 소스 전달. 도구의 병렬 실행, 진행 상태 스트리밍, 예약 작업과 결과 알림을 연결했습니다. [프로젝트 보기](https://baeksang.dev/work/timely)
+### 사주박사
 
-## 직접 만들고 운영하는 제품
+사주박사는 처음에 네이티브 앱으로 만들었습니다. 운영하면서는 화면을 한 번 고칠 때마다 빌드와 심사까지 생각해야 했습니다. 상담이나 운세 화면은 자주 써보고 고치는 쪽이 더 중요하다고 판단해, 그 화면들을 WebView로 옮겼습니다.
 
-### [사주박사](https://baeksang.dev/work/sajubaksa)
+상담 답변도 글만 보여주는 화면에서 바꿨습니다. AI가 설명에 필요한 원국·오행·대운을 고르면, 설명과 함께 해당 카드가 나옵니다.
+
+[Google Play](https://play.google.com/store/apps/details?id=com.sajubaksa.android) · [개발·출시 사례](https://baeksang.dev/work/sajubaksa)
+
+<details>
+<summary>WebView 개편 화면과 상담 카드 구현</summary>
 
 <p>
-<a href="https://baeksang.dev/assets/projects/sajubaksa/phone-01-master-wolryeong.webp"><img src="assets/screens/phone-01-master-wolryeong.webp" width="32%" alt="사주박사 실제 앱 화면 — 캐릭터 선택"></a>
-<a href="https://baeksang.dev/assets/projects/sajubaksa/phone-04-fortune-yearly-lifetime.webp"><img src="assets/screens/phone-04-fortune-yearly-lifetime.webp" width="32%" alt="사주박사 실제 앱 화면 — 신년·평생 운세"></a>
-<a href="https://baeksang.dev/assets/projects/sajubaksa/phone-02-tarot-money-job.webp"><img src="assets/screens/phone-02-tarot-money-job.webp" width="32%" alt="사주박사 실제 앱 화면 — 재물·직업 타로"></a>
+<img src="assets/screens/saju-webview-home.webp" width="37%" alt="WebView로 개편한 사주박사 홈 화면">
+<img src="assets/screens/saju-webview-daily.webp" width="37%" alt="WebView로 개편한 사주박사 오늘의 운세 화면">
 </p>
 
-<sub>포트폴리오에 공개한 실제 앱 화면 · 캐릭터 선택 / 운세 / 타로</sub>
+<sub>합성 프로필로 검증한 WebView 홈·운세 화면입니다. AI 상담 카드를 찍은 화면은 아닙니다.</sub>
 
-캐릭터와 대화하는 AI 운세 서비스. 웹·모바일·백엔드와 상담 기록, 크레딧·인앱결제를 개발하고 Google Play와 토스 앱인토스에 출시했습니다.
-
-[Google Play](https://play.google.com/store/apps/details?id=com.sajubaksa.android) · [개발 기록](https://baeksang.dev/notes/토스-미니앱-google-play-동시-출시-회고-사주박사)
-
-### [baeksang.dev](https://baeksang.dev)
-
-<a href="https://baeksang.dev/daily"><img src="assets/screens/baeksang-daily-20261106.png" width="800" alt="baeksang.dev 실제 웹 화면 — 오늘의 AI·개발 뉴스, 출처 필터와 기사 목록"></a>
-
-<sub>실제 운영 중인 AI 브리핑 페이지 · 2026.11.06 캡처</sub>
-
-AI·개발 소식의 수집 → 중복 제거 → 분류·편집 → 발행을 직접 개발·운영합니다. 성공한 작업의 결과를 재사용하고 실패 지점부터 다시 시작하도록 구성했습니다.
-
-[AI 브리핑](https://baeksang.dev/daily) · [개발 기록](https://baeksang.dev/notes/매일-아침-8시-ai가-개발-뉴스를-자동-큐레이션하기까지)
-
-### [HWPX 한글 도우미](https://baeksang.dev/work/hwpx)
-
-<img src="assets/portfolio/hwpx.png" width="800" alt="HWPX 한글 도우미: 참고자료와 양식을 바탕으로 대화하며 문서를 작성하고 저장하는 흐름">
-
-참고자료와 양식을 바탕으로 대화하며 한글 문서를 만드는 서비스입니다. 문서 버전·양식 구조 보존·자료 처리와 다운로드 흐름을 개발하고 유지보수합니다.
-
-<sub>업무 흐름을 설명하는 AI 인포그래픽이며 실제 화면이 아닙니다.</sub>
-
-[전체 프로젝트 보기 →](https://baeksang.dev/work)
-
-## 공개 코드
-
-### [DeepCloak](https://github.com/Mrbaeksang/deepcloak)
-
-리서치 엔진에 선택적 브라우저 재시도와 근거 기록을 연결한 **Python CLI · MCP 도구**입니다. 로컬 또는 외부 LLM을 선택할 수 있습니다.
-
-<img src="assets/deepcloak-public-demo.gif" width="760" alt="DeepCloak 공개 CLI 실행 데모">
-
-<sub>공개 저장소의 실제 실행 데모입니다.</sub>
-
-- [Korea Stock Analyzer MCP](https://github.com/Mrbaeksang/korea-stock-analyzer-mcp) — DART 공시·KRX 시세 조회·분석
-- [Skills 플러그인](https://github.com/Mrbaeksang/skills) — 요구사항 구체화·작업 분할·구현·검증 절차를 재사용하는 AI 네이티브 개발 워크플로 플러그인
-- [My Site Template](https://github.com/Mrbaeksang/my-site-template) — 화면에서 내용을 편집하는 Next.js 포트폴리오 템플릿
-
-## 현재 하는 일
-
-**마드라스체크 · AI사업개발실 책임** · 2026.04–현재
-
-- **Flow MCP** — 국내 협업툴 최초로 MCP 서버 개발부터 ChatGPT·Claude 커넥터 등록까지 전 과정 진행. 30일 평균 도구 호출 70.1만 건, 오류율 2% 이하 (초기 10~20%에서 개선)
-- **OKR SaaS** — 기획을 제외하고 설계·개발·배포·운영 단독 담당. 90일 평균 활성 회사 949곳, 활성 사용자 1,487명
-- **사내 업무 자동화** — 교육 운영 관리와 지출결의 기한 알림 등 반복 업무 개선
-
-<details>
-<summary>구현 과정에서 중요하게 다룬 문제</summary>
-
-- 스트리밍 응답의 chunk 경계와 앱·서버 간 데이터 계약
-- 저장된 도구명·인자를 코드로 실행하는 예약 작업과 실패 이력
-- 긴 AI 작업의 진행 상태 저장과 재접속 후 결과 조회
-- 결제 Webhook의 중복 전달과 실패 이벤트 재처리
-- 외부 AI API 사용이 제한된 환경에서의 로컬 모델 서빙
-
-[개발 철학과 판단 기록](https://baeksang.dev/harness)
+AI는 보여줄 블록과 순서를 고르고, 앱은 서버가 계산한 값으로 정해진 UI를 그립니다. 모델이 차트의 값을 새로 만들어 넣는 구조는 아닙니다. 예를 들어 오행 설명이 필요하면 답변 안에 오행 분포를 보여주되, 확인된 차트가 없으면 카드 없이 글만 보여줍니다.
 
 </details>
 
-## 주로 사용하는 기술
+| 프로젝트 | 하는 일 |
+| :--- | :--- |
+| **[HWPX 한글 도우미](https://baeksang.dev/work/hwpx)** | 한글 문서를 작성·변환하고, 결과를 미리본 뒤 다운로드합니다. |
+| **[baeksang.dev](https://baeksang.dev/work/baeksang-dev)** | 포트폴리오와 출처를 붙인 AI 뉴스레터입니다. |
+| **[DeepCloak](https://baeksang.dev/work/deepcloak)** | 출처를 수집하고 근거를 확인하는 CLI 리서치 도구입니다. |
 
-**웹·모바일** · TypeScript · React / Next.js · Kotlin Multiplatform / Compose  
-**백엔드** · Spring Boot · NestJS · Hono / Bun · FastAPI · Go  
-**데이터·운영** · PostgreSQL / pgvector · Redis · SQLite · Docker · AWS · Railway · Vercel  
-**AI·Agent** · Python · MCP · LangGraph · Spring AI · OpenRouter · vLLM
+## 마드라스체크 · flow
+
+- **OKR SaaS**: 목표 구조·권한 설계, 개발·배포·운영
+- **flow MCP**: MCP 서버 개발부터 ChatGPT·Claude 커넥터 등록까지 담당
+- **고객사 로컬 LLM**: 제한된 환경의 로컬 모델 연동과 코드단 하네스 구성
 
 <details>
-<summary>수상·선정·교육</summary>
+<summary>운영 지표와 작업 범위</summary>
 
-- 2026 국가AI대상 서울특별시장상 (플로우 리패턴, 팀 수상, 2026.10)
-- 2025 AI_TOP_100 본선 진출
-- APEX Expert AI 파일럿 44명 중 3위 · 88/100점 (2026.08)
-- Upstage Solar Agent Partner Program Stage 1 선정 (2026.07)
-- 마드라스체크 AI사업개발실 분기 혁신상
-- Anthropic Academy 18개 수료 · SQLD · TOEIC 815
+- **OKR SaaS**: 기획을 제외한 설계·개발·배포·운영을 단독으로 맡았습니다. 90일 평균 활성 회사 **949곳**, 활성 사용자 **1,487명**입니다.
+- **flow MCP**: 팀 프로젝트이며, 초기 **10~20%**였던 도구 호출 오류율을 **2% 이하**로 낮췄습니다.
 
 </details>
 
----
+## 기업 프로젝트 · 외주
 
-**개발할 업무 시스템이나 AI 제품이 있나요?**  
-현재 업무 방식과 필요한 기능을 알려주세요. 관련 수행 경험을 바탕으로 개발 범위를 함께 정리합니다.
+- **[AskUp · Upstage](https://baeksang.dev/work/askup)**: 문서 기반 대화, 응답 스트리밍, 대화 기억
+- **[Qnova](https://baeksang.dev/work/qnova)**: 교재 기반 학습자료 생성, 강사 검토·편집, PDF·DOCX 출력
+- **[Timely AI MCP Hub](https://baeksang.dev/work/timely)**: MCP 도구 예약 실행, 진행 상태 알림, 실패 이력
+- **[야무진마케팅](https://baeksang.dev/work/yamujin)**: 계약·캠페인 관리, 역할별 권한, 변경 이력
+- **[빌트이엔씨](https://baeksang.dev/work/built)**: 프로젝트 등록, 기본 계약 정보, 변경 이력 관리
 
-[이메일 보내기](mailto:qortkdgus95@gmail.com) · [포트폴리오 보기](https://baeksang.dev/work)
+<details>
+<summary>프로젝트에서 다룬 설계 문제</summary>
+
+- **AskUp · Upstage**: 사용자 앱뿐 아니라 백엔드와 관리자 기능도 맡았습니다. 문서를 첨부한 대화가 이어질 때에도 응답을 스트리밍하고 대화 기억을 유지하는 흐름을 연결했습니다.
+- **Qnova**: AI가 만든 학습자료를 바로 내보내지 않고, 강사가 내용을 확인하고 고친 뒤 필요한 형식으로 출력하도록 구성했습니다.
+- **Timely AI MCP Hub**: 예약 등록과 실제 도구 실행을 나눴습니다. 실행 중에는 진행 상황을 보내고, 실패한 작업은 이후 이력에서 확인할 수 있게 했습니다.
+
+</details>
