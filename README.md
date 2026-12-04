@@ -12,11 +12,11 @@
 
 ## 오픈소스
 
-### Skills
+### [Skills](https://github.com/Mrbaeksang/skills)
 
-**Claude Code·Codex 플러그인.** 요구사항 정리, 기존 구현 재사용, 동작 검증을 각각 호출할 수 있는 스킬로 만들었습니다.
+AI에게 같은 설명을 반복하거나, 이미 있는 코드를 다시 만들게 하거나, 읽지 않을 보고서를 받는 일이 싫었습니다. 그래서 제가 Claude Code와 Codex에 일을 맡길 때 쓰는 기준을 플러그인으로 만들었습니다.
 
-[소스 코드](https://github.com/Mrbaeksang/skills) · [설치](https://github.com/Mrbaeksang/skills#설치) · [합성 UI 검증 기록](https://github.com/Mrbaeksang/skills/pull/80)
+질문은 한 번에 모으고, 새로 짜기 전에 기존 코드가 어디서 쓰이는지부터 봅니다. 테스트가 초록색이어도 사용자가 하려던 일이 실제로 되는지 확인합니다. 남기는 기록도 다음 사람이 이어서 일하는 데 필요한 것만 남깁니다.
 
 | 프로젝트 | 하는 일 |
 | :--- | :--- |
@@ -27,21 +27,23 @@
 
 ### 사주박사
 
-- 캐릭터와 대화하며 사주·운세·타로를 보는 개인 프로젝트입니다. Google Play와 토스 앱인토스에 출시했습니다.
-- 상담·운세 화면을 WebView 기반으로 옮기고, 홈과 운세 결과 화면을 재구성했습니다.
-- **생성형 UI**: AI가 답변에 필요한 사주 원국·오행 분포·대운 블록을 고르면 앱이 해당 내용을 카드로 그립니다. 차트의 값은 서버 계산 결과를 사용합니다.
+사주박사는 처음에 네이티브 앱으로 만들었습니다. 운영하면서는 화면을 한 번 고칠 때마다 빌드와 심사까지 생각해야 했습니다. 상담이나 운세 화면은 자주 써보고 고치는 쪽이 더 중요하다고 판단해, 그 화면들을 WebView로 옮겼습니다.
 
-[Google Play](https://play.google.com/store/apps/details?id=com.sajubaksa.android) · [개발·출시 사례](https://baeksang.dev/work/sajubaksa)
+상담 답변도 글만 보여주는 화면에서 바꿨습니다. AI가 설명에 필요한 원국·오행·대운을 고르면, 설명과 함께 해당 카드가 나옵니다.
+
+[Google Play](https://play.google.com/store/apps/details?id=com.sajubaksa.android) · [출시 회고](https://baeksang.dev/work/sajubaksa)
 
 <details>
-<summary>개편한 WebView 화면 보기</summary>
+<summary>WebView 개편 화면과 상담 카드 구현</summary>
 
 <p>
-<img src="assets/screens/saju-webview-home.webp" width="37%" alt="개편한 사주박사 WebView 홈 화면">
-<img src="assets/screens/saju-webview-daily.webp" width="37%" alt="개편한 사주박사 WebView 오늘의 운세 결과">
+<img src="assets/screens/saju-webview-home.webp" width="37%" alt="WebView로 개편한 사주박사 홈 화면">
+<img src="assets/screens/saju-webview-daily.webp" width="37%" alt="WebView로 개편한 사주박사 오늘의 운세 화면">
 </p>
 
-<sub>합성 프로필로 렌더링한 WebView 홈·운세 화면입니다. 앱스토어 배포 버전이나 AI 상담 카드 캡처는 아닙니다.</sub>
+<sub>합성 프로필로 검증한 WebView 홈·운세 화면입니다. AI 상담 카드를 찍은 화면은 아닙니다.</sub>
+
+AI는 보여줄 블록과 순서를 고르고, 앱은 서버가 계산한 값으로 정해진 UI를 그립니다. 모델이 차트의 값을 새로 만들어 넣는 구조는 아닙니다. 예를 들어 오행 설명이 필요하면 본문 옆에 오행 분포를 보여주되, 확인된 차트가 없으면 카드 없이 글만 보여줍니다.
 
 </details>
 
@@ -58,11 +60,10 @@
 - **고객사 로컬 LLM**: 제한된 환경의 로컬 모델 연동과 코드단 하네스 구성
 
 <details>
-<summary>담당 범위 자세히 보기</summary>
+<summary>운영 지표와 작업 범위</summary>
 
-- **OKR SaaS**: 기획을 제외하고 목표의 구조와 접근 권한부터 개발·배포·운영까지 단독으로 맡았습니다.
-- **flow MCP**: 팀 프로젝트에서 MCP 서버 개발과 ChatGPT·Claude 커넥터 등록을 담당했습니다.
-- **고객사 로컬 LLM**: 외부 AI API 사용이 제한된 환경에서 모델을 연결하고 애플리케이션에서 호출할 수 있게 구성했습니다.
+- **OKR SaaS**: 기획을 제외한 설계·개발·배포·운영을 단독으로 맡았습니다. 90일 평균 활성 회사 **949곳**, 활성 사용자 **1,487명**입니다.
+- **flow MCP**: 팀 프로젝트이며, 초기 **10~20%**였던 도구 호출 오류율을 **2% 이하**로 낮췄습니다.
 
 </details>
 
@@ -75,12 +76,10 @@
 - **[빌트이엔씨](https://baeksang.dev/work/built)**: 프로젝트 등록, 기본 계약 정보, 변경 이력 관리
 
 <details>
-<summary>담당 범위 자세히 보기</summary>
+<summary>프로젝트에서 다룬 설계 문제</summary>
 
-- **AskUp · Upstage**: 사용자 앱·백엔드·관리자 기능을 개발하고 문서 처리, 응답 스트리밍, 대화 기억을 연결했습니다.
-- **Qnova**: 교재 업로드부터 AI 자료 생성, 강사 검토·수정, 파일 출력까지 웹·백엔드를 개발했습니다.
-- **Timely AI MCP Hub**: 예약과 실행을 구분하고, 진행 상황과 실패 이력을 확인할 수 있게 구현했습니다.
-- **야무진마케팅**: 업체·캠페인 관리와 외주 발주서 생성, 역할별 권한과 변경 이력을 구현했습니다.
-- **빌트이엔씨**: 프로젝트 등록과 기본 계약 정보 및 변경 이력 관리 기능을 개발하고 있습니다.
+- **AskUp · Upstage**: 사용자 앱뿐 아니라 백엔드와 관리자 기능도 맡았습니다. 문서를 첨부한 대화가 이어질 때에도 응답을 스트리밍하고 대화 기억을 유지하는 흐름을 연결했습니다.
+- **Qnova**: AI가 만든 학습자료를 바로 내보내지 않고, 강사가 내용을 확인하고 고친 뒤 필요한 형식으로 출력하도록 구성했습니다.
+- **Timely AI MCP Hub**: 예약 등록과 실제 도구 실행을 나눴습니다. 실행 중에는 진행 상황을 보내고, 실패한 작업은 이후 이력에서 확인할 수 있게 했습니다.
 
 </details>
