@@ -10,11 +10,18 @@
 
 [포트폴리오](https://baeksang.dev/work) · [개발 기록](https://baeksang.dev/notes) · [이메일](mailto:contact@baeksang.dev)
 
-## 오픈소스 · Skills
+## 오픈소스
+
+### Skills
 
 **Claude Code·Codex 플러그인.** 요구사항 정리, 기존 구현 재사용, 동작 검증을 각각 호출할 수 있는 스킬로 만들었습니다.
 
 [소스 코드](https://github.com/Mrbaeksang/skills) · [설치](https://github.com/Mrbaeksang/skills#설치) · [합성 UI 검증 기록](https://github.com/Mrbaeksang/skills/pull/80)
+
+| 프로젝트 | 하는 일 |
+| :--- | :--- |
+| **[Korea Stock Analyzer MCP](https://github.com/Mrbaeksang/korea-stock-analyzer-mcp)** | 실제 DART 공시와 KRX 시세로 한국 상장사를 분석하는 원격 MCP 서버입니다. |
+| **[My Site Template](https://github.com/Mrbaeksang/my-site-template)** | 코딩 없이 편집 모드에서 글과 사진을 바꿀 수 있는 Next.js 포트폴리오 템플릿입니다. |
 
 ## 개인 프로젝트
 
