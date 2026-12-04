@@ -1,7 +1,8 @@
+[![Selected Work — 백상현, Full-stack AI Product Engineer · 프로젝트 15개](assets/profile/selected-work-cover.svg)](https://baeksang.dev/work)
+
 # 백상현 · Sanghyeon Baek
 
-**Full-stack AI Product Engineer**  
-[baeksang.dev](https://baeksang.dev) · [Portfolio](https://baeksang.dev/work) · [Email](mailto:contact@baeksang.dev)
+[포트폴리오](https://baeksang.dev/work) · [이메일](mailto:contact@baeksang.dev)
 
 [Skills](#01--skills) · [사주박사](#02--사주박사) · [제품 개발·기업 프로젝트](#03--제품-개발기업-프로젝트) · [개인 프로젝트](#04--개인-프로젝트)
 
@@ -19,7 +20,10 @@
 
 [Google Play](https://play.google.com/store/apps/details?id=com.sajubaksa.android) · [개발·출시 사례](https://baeksang.dev/work/sajubaksa)
 
-<a href="https://baeksang.dev/work/sajubaksa"><img src="assets/screens/phone-01-master-wolryeong.webp" width="220" alt="사주박사 실제 앱의 월령공주 선택 화면"></a>
+<p>
+<a href="https://baeksang.dev/work/sajubaksa"><img src="assets/screens/phone-01-master-wolryeong.webp" width="36%" alt="사주박사 실제 앱: 월령공주 선택"></a>
+<a href="https://baeksang.dev/work/sajubaksa"><img src="assets/screens/phone-02-tarot-money-job.webp" width="36%" alt="사주박사 실제 앱: 금전·직업 타로"></a>
+</p>
 
 ## 03 / 제품 개발·기업 프로젝트
 
