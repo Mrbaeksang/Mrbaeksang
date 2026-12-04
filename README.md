@@ -31,7 +31,7 @@ AI에게 같은 설명을 반복하거나, 이미 있는 코드를 다시 만들
 
 상담 답변도 글만 보여주는 화면에서 바꿨습니다. AI가 설명에 필요한 원국·오행·대운을 고르면, 설명과 함께 해당 카드가 나옵니다.
 
-[Google Play](https://play.google.com/store/apps/details?id=com.sajubaksa.android) · [출시 회고](https://baeksang.dev/work/sajubaksa)
+[Google Play](https://play.google.com/store/apps/details?id=com.sajubaksa.android) · [개발·출시 사례](https://baeksang.dev/work/sajubaksa)
 
 <details>
 <summary>WebView 개편 화면과 상담 카드 구현</summary>
@@ -43,7 +43,7 @@ AI에게 같은 설명을 반복하거나, 이미 있는 코드를 다시 만들
 
 <sub>합성 프로필로 검증한 WebView 홈·운세 화면입니다. AI 상담 카드를 찍은 화면은 아닙니다.</sub>
 
-AI는 보여줄 블록과 순서를 고르고, 앱은 서버가 계산한 값으로 정해진 UI를 그립니다. 모델이 차트의 값을 새로 만들어 넣는 구조는 아닙니다. 예를 들어 오행 설명이 필요하면 본문 옆에 오행 분포를 보여주되, 확인된 차트가 없으면 카드 없이 글만 보여줍니다.
+AI는 보여줄 블록과 순서를 고르고, 앱은 서버가 계산한 값으로 정해진 UI를 그립니다. 모델이 차트의 값을 새로 만들어 넣는 구조는 아닙니다. 예를 들어 오행 설명이 필요하면 답변 안에 오행 분포를 보여주되, 확인된 차트가 없으면 카드 없이 글만 보여줍니다.
 
 </details>
 
